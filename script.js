@@ -18,7 +18,7 @@ const projects = [
     imageUrl: 'https://i.ibb.co/tgps14t/PlusMart.png',
     description:
       'An e-commerce Flutter app with product listing, cart, favorites, search, and CRUD flows.',
-    githubRepoLink: '',
+    githubRepoLink: 'https://github.com/ahmedhamodaa/plusmart_store_app',
     technologies: ['Flutter', 'Dart', 'REST API', 'HTTP', 'Material Design'],
   },
   {
